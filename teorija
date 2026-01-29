@@ -1,0 +1,58 @@
+Uloga pojačanja senzorskih signala je da se slabi izlazni signal senzora prilagodi mjernom i upravljačkom sistemu, kako bi se vrijednost mjerene veličine dobila tačnije, stabilnije i pouzdanije.
+
+Evo jasno, školski objašnjeno 👇
+
+🔹 Zašto je pojačanje potrebno?
+
+Većina senzora daje vrlo male signale:
+
+npr. mV (termopar)
+
+µA ili mA
+
+vrlo male promjene napona
+
+➡ Takvi signali su:
+
+osjetljivi na šum
+
+teško mjerljivi
+
+loše iskorišteni od A/D pretvarača
+
+🔹 Uloga pojačanja senzorskog signala
+
+1️⃣ Povećanje rezolucije mjerenja
+Pojačan signal bolje koristi puni mjerni opseg (npr. 0–10 V), što daje:
+
+finije očitanje
+
+manju kvantizacijsku grešku
+
+2️⃣ Poboljšanje odnosa signal/šum (SNR)
+Signal postaje znatno veći od šuma → mjerenje je stabilnije i tačnije.
+
+3️⃣ Prilagođenje mjernoj elektronici
+Pojačanje omogućava kompatibilnost sa:
+
+PLC ulazima
+
+A/D konvertorima
+
+mjernim karticama
+
+4️⃣ Tačniju obradu mjerene veličine
+Manja relativna greška → realnija vrijednost fizičke veličine (temperatura, pritisak, sila…).
+
+🔹 Primjer (jednostavan)
+
+Termopar daje:
+
+5 mV → teško mjerljivo
+
+Nakon pojačanja ×1000:
+
+5 V → precizno očitavanje
+
+➡ Bez pojačanja: velika greška
+➡ Sa pojačanjem: tačno mjerenje
